@@ -1,6 +1,6 @@
 # Daniel Carlos da Silva
 
-**Tech Lead | Engenharia de Software | Azure DevOps e CI/CD | Automação de Code Review com IA**
+**Líder Técnico (Tech Lead) | Engenharia de Software | Azure DevOps e CI/CD | Automação de Code Review com IA**
 
 📍 Maracanaú, Ceará, Brasil
 
@@ -10,13 +10,13 @@
 
 ## Sobre
 
-Sou Tech Lead de Engenharia de Software, com passagem como Gerente de Tecnologia e mais de 10 anos de experiência em liderança de times multidisciplinares, engenharia de software, cloud computing, dados e inteligência artificial aplicada a negócios. Atuo conectando estratégia, tecnologia e operação para entregar soluções escaláveis, seguras e orientadas a resultado. Tenho experiência na gestão de equipes de desenvolvimento, infraestrutura, suporte e análise de sistemas, conduzindo projetos com metodologias ágeis, governança, LGPD, DevOps e arquitetura cloud-native. Nos últimos anos, liderei iniciativas envolvendo sistemas internos, automação de processos, integrações via APIs, arquitetura AWS Serverless, Data Lake, auditoria digital, plataformas corporativas e soluções com IA para validação de dados e relatórios operacionais. Minha atuação combina visão técnica e gestão de pessoas, com foco em eficiência operacional, redução de custos, qualidade das entregas, evolução dos times e transformação digital.
+Sou Líder Técnico (Tech Lead) de Engenharia de Software, com passagem como Gerente de Tecnologia e mais de 10 anos de experiência em liderança de times multidisciplinares, engenharia de software, cloud computing, dados e inteligência artificial aplicada a negócios. Atuo conectando estratégia, tecnologia e operação para entregar soluções escaláveis, seguras e orientadas a resultado. Tenho experiência na gestão de equipes de desenvolvimento, infraestrutura, suporte e análise de sistemas, conduzindo projetos com metodologias ágeis, governança, LGPD, DevOps e arquitetura cloud-native. Nos últimos anos, liderei iniciativas envolvendo sistemas internos, automação de processos, integrações via APIs, arquitetura AWS Serverless, Data Lake, auditoria digital, plataformas corporativas e soluções com IA para validação de dados e relatórios operacionais. Minha atuação combina visão técnica e gestão de pessoas, com foco em eficiência operacional, redução de custos, qualidade das entregas, evolução dos times e transformação digital.
 
 ---
 
 ## Experiência Profissional
 
-### Tech Lead | Engenharia de Software
+### Líder Técnico (Tech Lead) | Engenharia de Software
 **Fits 450** · Tempo integral · nov de 2026 - o momento · Fortaleza, Ceará, Brasil · No local
 
 Atuo na liderança técnica de Engenharia de Software, conectando Produto e Arquitetura ao time de desenvolvimento. Organizo o fluxo de entrega do refinamento do backlog ao deploy em produção, alinhando escopo, critérios de aceite, prioridades e dependências. Uso Scrum para planejar as sprints e acompanhar as entregas, e atuo na governança de pull requests e releases com Git, Azure DevOps e CI/CD.

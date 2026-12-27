@@ -1,6 +1,6 @@
 # Portfólio — Daniel Carlos da Silva
 
-Site pessoal de uma página, publicado via GitHub Pages.
+Site pessoal de uma página, publicado em `danielcarlos.dev` (nginx na VM `jarvis`, Google Compute Engine; o GitHub Pages é só um espelho).
 
 🔗 **Site:** https://daniellcarllos.github.io/portfolio-daniel-carlos/
 
@@ -42,7 +42,7 @@ Site pessoal de uma página, publicado via GitHub Pages.
    ./update-site.sh "descrição da mudança"
    ```
 
-   O script faz `git add`, `commit`, `push` e aguarda o GitHub Pages publicar a nova versão automaticamente.
+   O script faz `git add`, `commit` e `push`, depois atualiza o clone do site na VM via `gcloud compute ssh` (apenas fast-forward) e confere se o domínio responde. Requer `gcloud` autenticado com acesso ao projeto da VM.
 
 ## Publicando um novo artigo
 

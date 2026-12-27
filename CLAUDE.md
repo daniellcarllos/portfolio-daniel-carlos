@@ -4,7 +4,7 @@ Este arquivo é lido automaticamente por assistentes de IA (Claude Code e simila
 
 ## Sobre o projeto
 
-Site pessoal de uma página (+ subseção de artigos), **HTML/CSS/JS puro, sem build e sem dependências**, publicado via GitHub Pages em `danielcarlos.dev`.
+Site pessoal de uma página (+ subseção de artigos), **HTML/CSS/JS puro, sem build e sem dependências**, publicado em `danielcarlos.dev`. **O domínio é servido pelo nginx da VM `jarvis` (Google Compute Engine), a partir de um clone git em `/apps/portfolio-daniel-carlos` — não pelo GitHub Pages**, que é só um espelho (`daniellcarllos.github.io/portfolio-daniel-carlos`). Um push sozinho não muda o site no domínio: o `update-site.sh` sincroniza a VM (fast-forward) e confere o domínio.
 
 ```
 .
@@ -21,7 +21,7 @@ Site pessoal de uma página (+ subseção de artigos), **HTML/CSS/JS puro, sem b
 │                         # detalhado que os cards da home — usar como base ao atualizar curriculo.html)
 ├── assets/curriculo-daniel-carlos-da-silva.pdf  # PDF gerado a partir de curriculo.html (ver abaixo)
 ├── sitemap.xml, robots.txt
-└── update-site.sh       # git add + commit + push (publica no GitHub Pages)
+└── update-site.sh       # commit + push + atualiza a VM que serve danielcarlos.dev (via gcloud)
 ```
 
 Não introduza um framework, bundler ou gerenciador de pacotes para resolver uma tarefa pontual. O site é deliberadamente estático.
