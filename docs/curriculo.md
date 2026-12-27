@@ -116,7 +116,7 @@ Ferramenta em Python que lê indicadores como horas extras acumuladas, ocorrênc
 _Daniel liderou iniciativas de Inteligência Artificial aplicada a processos de negócio de alta complexidade, incluindo a implementação de sistemas multi-agente para triagem automatizada de licitações e a incorporação de LLMs e agentes autônomos na plataforma eco3e para automação documental e auditoria digital. Sua atuação em IA combina visão estratégica com execução técnica, transformando processos manuais e repetitivos em fluxos inteligentes, escaláveis e orientados a resultado mensurável._
 
 #### Sistema Multi-Agente de IA para Análise de Licitações
-*3e Soluções · 2023–2026*
+*3e Soluções · fev de 2026*
 
 Desenvolveu e implementou um sistema experimental composto por múltiplos agentes de IA especializados para automatizar a triagem e análise de editais de licitação. Substituiu o processo manual de abertura de portais, download de editais e leitura de dezenas de páginas por um fluxo automatizado e orientado a relevância estratégica. Reduziu drasticamente o tempo investido em análises de oportunidades não aderentes ao portfólio da empresa.
 
@@ -194,6 +194,8 @@ Liderou tecnicamente a plataforma eco3e, que sustenta os programas E+ Reciclagem
 - Automatizou significativamente o processamento de bonificações, eliminando etapas manuais de cálculo e crédito
 - Garantiu rastreabilidade e auditoria digital completa do ciclo de coleta e bonificação
 
+- Programas atendidos com impacto público: em uma única distribuidora, mais de 21 mil clientes beneficiados com bônus na conta de energia em um ano; em outra, milhares de toneladas de resíduos recicláveis com destinação correta e registrada
+
 **Tecnologias:** Python, AWS, LLMs, Agentes Autônomos, Engenharia de Dados, Automação Documental
 
 #### Implementação de Cultura Ágil e Desenvolvimento de Times Full Cycle
@@ -245,5 +247,7 @@ Implementou estrutura de gestão de SLA baseada em dados e indicadores operacion
 - Alcançou taxa de resolução superior a 101% em relação aos tickets criados em ciclo de 29 dias (524 resolvidos para 516 criados)
 - Manteve apenas 3 tickets pendentes em operação com alta diversidade de demandas e equipe enxuta
 - Estabeleceu cultura de melhoria contínua baseada em indicadores mensuráveis de desempenho
+- Satisfação do atendimento: 589 avaliações no helpdesk em seis meses, 579 "Ótimo", 6 "Regular" e 4 "Ruim"
+- Escopo atendido: sistemas internos e ERP, service desk, infraestrutura e acessos, sistemas web e mobile, Power BI, integrações com sistemas externos e plataformas como AUVO, ENEXE e Bônus Eficiente
 
 **Tecnologias:** Helpdesk, Gestão de Indicadores, Kanban, Scrum
