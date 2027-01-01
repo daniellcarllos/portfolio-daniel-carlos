@@ -27,20 +27,6 @@ document.addEventListener('keydown', (event) => {
 
 window.matchMedia('(max-width: 820px)').addEventListener('change', () => setMenuOpen(false));
 
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('in');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0 });
-
-document.querySelectorAll('.reveal').forEach((el, i) => {
-  el.style.transitionDelay = `${(i % 3) * 0.06}s`;
-  revealObserver.observe(el);
-});
-
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // cursor spotlight

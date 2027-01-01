@@ -7,7 +7,7 @@
   --line-strong:#2c4d55;
   --ink:#e8f0ee;
   --ink-dim:#9fb4b2;
-  --ink-faint:#6c8581;
+  --ink-faint:#98aeaa;
   --accent:#e0a458;       /* âmbar */
   --accent-2:#4fd1c0;     /* verde-cloud */
   --accent-deep:#b8803a;
@@ -287,12 +287,7 @@ section{padding:74px 0;border-bottom:1px solid var(--line-soft)}
   background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);
   padding:26px 24px;display:flex;flex-direction:column;transition:.3s var(--ease);position:relative;overflow:hidden;
 }
-.proj::after{content:"";position:absolute;left:0;top:0;width:3px;height:0;background:var(--accent);transition:height .3s var(--ease)}
-.proj:hover{
-  border-color:rgba(224,164,88,.45);transform:translateY(-4px);
-  box-shadow:0 20px 44px -20px rgba(224,164,88,.3), 0 0 32px -14px rgba(79,209,192,.2);
-}
-.proj:hover::after{height:100%}
+
 .proj .cat{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent-2);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
 .proj h3{font-family:'Space Grotesk',sans-serif;font-size:20px;margin-bottom:10px;line-height:1.2}
 .proj p{font-size:15px;color:var(--ink-dim);margin-bottom:16px;flex-grow:1}
@@ -434,7 +429,7 @@ html.article-is-loading .article-loading{display:flex}
 footer{padding:34px 0;text-align:center}
 footer p{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-faint)}
 
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.reveal{opacity:1;transform:none}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
@@ -474,3 +469,14 @@ footer p{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-f
   .contact-links .btn{justify-content:center}
   .contact-links .btn{padding:11px 12px;font-size:12px}
 }
+
+/* Conteúdo e controles para leitura rápida e navegação por teclado. */
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.projects-intro{color:var(--ink-dim);margin-bottom:24px}
+.more-projects{margin-top:24px}
+.more-projects summary{color:var(--accent);cursor:pointer;font-weight:600;padding:12px 0}
+.more-projects[open] summary{margin-bottom:16px}
+.project-link{color:var(--accent);font-weight:600;margin-top:20px;align-self:flex-start}
+.project-link:hover{text-decoration:underline}
+.proj .cat,.chip{font-size:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

@@ -9,9 +9,6 @@
 <link rel="canonical" href="https://danielcarlos.dev/curriculo.html">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#171b1e;
@@ -24,7 +21,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{
   background:var(--bg-page);color:var(--ink);
-  font-family:'Inter',Arial,Helvetica,sans-serif;
+  font-family:Arial,Helvetica,sans-serif;
   line-height:1.42;
   -webkit-font-smoothing:antialiased;
 }
@@ -57,7 +54,7 @@ body{
 }
 
 header.cv-head{margin-bottom:20px}
-h1{font-size:25px;font-weight:700;letter-spacing:-.01em}
+h1{font-size:25px;font-weight:700;letter-spacing:normal}
 .role-line{font-size:13.5px;color:var(--accent);font-weight:600;margin-top:3px}
 .contact-line{font-size:12.5px;color:var(--ink-dim);margin-top:8px}
 .contact-line span{white-space:nowrap}
@@ -66,12 +63,12 @@ h1{font-size:25px;font-weight:700;letter-spacing:-.01em}
 .contact-line a:hover{text-decoration:underline}
 
 h2{
-  font-size:12.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);
+  font-size:12.5px;font-weight:700;letter-spacing:normal;text-transform:uppercase;color:var(--accent);
   border-bottom:1.5px solid var(--accent);padding-bottom:4px;margin:22px 0 10px;
 }
 h2:first-of-type{margin-top:22px}
 
-.summary{font-size:13px;color:var(--ink);text-align:justify}
+.summary{font-size:13px;color:var(--ink);text-align:left}
 
 .job{margin-bottom:14px}
 .job:last-child{margin-bottom:0}
@@ -104,7 +101,7 @@ h2:first-of-type{margin-top:22px}
 <div class="toolbar">
   <a href="index.html">← Voltar ao portfólio</a>
   <div class="toolbar-actions">
-    <a class="download" href="assets/curriculo-daniel-carlos-da-silva.pdf" download="curriculo-daniel-carlos-da-silva.pdf">Baixar currículo ATS (PDF)</a>
+    <a class="download" href="assets/curriculo-daniel-carlos-da-silva.pdf" download="curriculo-daniel-carlos-da-silva.pdf">Baixar currículo (PDF)</a>
     <button onclick="window.print()">Imprimir / Salvar como PDF</button>
   </div>
 </div>
@@ -121,11 +118,11 @@ h2:first-of-type{margin-top:22px}
       <span><a href="https://www.linkedin.com/in/danielcdasilva" target="_blank" rel="noopener">https://www.linkedin.com/in/danielcdasilva</a></span>
       <span><a href="https://danielcarlos.dev" target="_blank" rel="noopener">https://danielcarlos.dev</a></span>
     </div>
-    <div class="targets">Posições-alvo: Líder Técnico / Tech Lead · Gerente de Tecnologia/TI · Engineering Manager · Tech Lead Manager · Coordenador de TI · Gerente de Projetos de Dados</div>
+    <div class="targets">Posição-alvo: Líder Técnico / Tech Lead em Engenharia de Software</div>
   </header>
 
   <h2>Resumo Profissional</h2>
-  <p class="summary">Líder Técnico (Tech Lead) de Engenharia de Software com 11+ anos de experiência em liderança de times multidisciplinares, engenharia de software, cloud computing, dados e inteligência artificial aplicada a negócio. Atualmente conecto Produto e Arquitetura ao time de desenvolvimento, com governança de pull requests e releases em Azure DevOps e CI/CD e automação de code review com IA. Como Gerente de Tecnologia na 3e Soluções, liderei um time de 19 pessoas. Combino visão técnica hands-on (Python, PHP, AWS, Data Lake, agentes de IA) com gestão de pessoas e governança, entregando soluções escaláveis e orientadas a resultado operacional e financeiro.</p>
+  <p class="summary">Líder Técnico (Tech Lead) de Engenharia de Software com mais de 11 anos de experiência em tecnologia e atuação em liderança de times multidisciplinares, engenharia de software, cloud computing, dados e inteligência artificial aplicada a negócio. Atualmente conecto Produto e Arquitetura ao time de desenvolvimento, com governança de pull requests e releases em Azure DevOps e CI/CD e automação de code review com IA. Como Gerente de Tecnologia na 3e Soluções, liderei um time de 19 pessoas. Combino visão técnica hands-on (Python, PHP, AWS, Data Lake, agentes de IA) com gestão de pessoas e governança, entregando soluções escaláveis e orientadas a resultado operacional e financeiro.</p>
 
   <h2>Experiência Profissional</h2>
 
@@ -153,9 +150,9 @@ h2:first-of-type{margin-top:22px}
       <p><b>•</b> Desenvolvimento de sistema multi-agente de IA para triagem e análise automatizada de editais de licitação, reduzindo significativamente o tempo de análise manual.</p>
       <p><b>•</b> Desenvolvimento do 3e Lex, assistente de IA para análise de contratos em PDF: time de agentes (ingestão com OCR, indexação RAG em pgvector, análise de risco e multas) que responde com citação de documento, cláusula e página, validada por auditor automático antes de exibir a resposta.</p>
       <p><b>•</b> Liderança técnica da plataforma eco3e (programas E+ Reciclagem e Ecoenel, concessionárias Enel e Equatorial), com agentes de IA para auditoria e rastreabilidade digital.</p>
-      <p><b>•</b> Liderança técnica da plataforma Troca com Bônus (Equatorial Goiás, PEE ANEEL): backend migrado para AWS Serverless, processando mais de 16 mil solicitações de cadastro, com cerca de 93% de aprovação e nenhum incidente grave em campanha.</p>
+      <p><b>•</b> Liderança técnica da plataforma Troca com Bônus (Equatorial Goiás, PEE ANEEL): backend migrado para AWS Serverless, processando mais de 16 mil solicitações de cadastro, com cerca de 93% dos cadastros avaliados aprovados e nenhum incidente grave em campanha.</p>
       <p><b>•</b> Supervisão de sistema de IA para automação de auditoria e validação de relatórios de campo geolocalizados, alcançando 100% de integração e conformidade (Approvols/LPT).</p>
-      <p><b>•</b> Suporte tecnológico ao crescimento de 52% da empresa em 2024 (revista Exame), com projeção de R$ 200 milhões de faturamento para 2026.</p>
+      <p><b>•</b> Liderança da equipe de tecnologia que apoiou a operação da 3e Soluções, empresa que cresceu 52% em 2024, segundo a revista Exame.</p>
       <p><b>•</b> Gestão de stakeholders, otimização contínua de custos de infraestrutura cloud e governança de segurança da informação e LGPD no setor energético.</p>
     </div>
   </div>
@@ -190,12 +187,12 @@ h2:first-of-type{margin-top:22px}
   </div>
 
   <h2>Formação Acadêmica</h2>
-  <p class="edu-row"><b>Pós-graduação Lato Sensu — Inteligência Artificial</b> · UNIFOR <span class="edu-when">— Jan 2026 – Dez 2026 (em curso)</span></p>
+  <p class="edu-row"><b>Pós-graduação Lato Sensu — Inteligência Artificial</b> · UNIFOR <span class="edu-when">— Jan 2026 – Dez 2026</span></p>
   <p class="edu-row"><b>MBA — Liderança e Gestão de Pessoas</b> · Descomplica <span class="edu-when">— Mai 2026 – Fev 2027 (em curso)</span></p>
   <p class="edu-row"><b>Pós-graduação Lato Sensu — Engenharia de Software</b> · Descomplica <span class="edu-when">— Jul 2025 – Jan 2026 (concluída)</span></p>
   <p class="edu-row"><b>Graduação Tecnológica — Redes de Computadores</b> · Faculdade Evolução <span class="edu-when">— 2013 – 2016 (concluída)</span></p>
 
-  <h2>Certificações</h2>
+  <h2>Cursos e Certificações</h2>
   <p class="cert-row"><b>Gerenciamento Avançado de Projetos</b> — <span class="cert-meta">Descomplica · out 2025</span></p>
   <p class="cert-row"><b>Comunicação Assertiva para Gestores de Alto Desempenho</b> — <span class="cert-meta">LinkedIn · dez 2025</span></p>
   <p class="cert-row"><b>Interface de Software</b> — <span class="cert-meta">Descomplica · ago 2025</span></p>
